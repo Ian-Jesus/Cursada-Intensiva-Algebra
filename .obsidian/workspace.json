@@ -21,13 +21,28 @@
               "icon": "lucide-file",
               "title": "Introducción al Seminario Intensivo"
             }
+          },
+          {
+            "id": "ed18666cfd4e21df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Matrices.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Matrices"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "d08ddd05553eace0",
         "type": "tabs",
-        "dimension": 28.703703703703702,
+        "dimension": 28.703703703703706,
         "children": [
           {
             "id": "c1feb26c2b48584b",
@@ -206,9 +221,21 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "53451d8367892b9b",
+  "active": "ed18666cfd4e21df",
   "lastOpenFiles": [
-    "cree un enlace.md",
-    "Introducción al Seminario Intensivo.md"
+    "Pasted image 20261215104625.png",
+    "Pasted image 20261215104610.png",
+    "Pasted image 20261215104520.png",
+    "Pasted image 20261215104518.png",
+    "Pasted image 20261215104506.png",
+    "Introducción al Seminario Intensivo.md",
+    "Matrices.md",
+    "Pasted image 20261215092942.png",
+    "Pasted image 20261215092919.png",
+    "Pasted image 20261215092917.png",
+    "Pasted image 20261215092859.png",
+    "Pasted image 20261215074647.png",
+    "Pasted image 20261215074247.png",
+    "cree un enlace.md"
   ]
 }

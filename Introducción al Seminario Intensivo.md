@@ -1,5 +1,5 @@
 Bloque I
-- Matrices
+- [[Matrices]]
 - Sistemas de Ecuaciones Lineales
 - Determinantes
 Bloque II
@@ -21,3 +21,4 @@ Bloque III
 - 20 preguntas en 15 minutos (Se aprueba con 6) <--- Cuestionario
 - armado de apuntes: "hay momentos de sorpresa" a veces se puede usar un resumen, apunte o formulario
 - mail o mensaje privado por plataforma --> Nombre, apellido, N de Legajo, Materia -> luego la consulta o aviso
+
