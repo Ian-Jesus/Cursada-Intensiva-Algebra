@@ -138,3 +138,55 @@ Si A y B son matrices (de tamaño tal que las operaciones dadas están definidas
 
 Verificar a través de la resolución justificada si cada ítem es V o F
 ![[Pasted image 20261215104625.png]]
+## 12. Operaciones elementales por fila
+
+Se denomina OPERACIÓN ELEMENTAL sobre una matriz a cualquiera de las siguientes acciones:
+![[Pasted image 20261217193525.png]]
+### Operaciones elementales por fila o renglón.
+
+_Se trabajará siempre con OE por filas_
+
+OE1 (operación elemental tipo 1) Intercambio de dos filas.
+
+OE2 (operación elemental tipo 2) Multiplicación de una fila por una constante diferente de cero.
+
+OE3 (operación elemental tipo 3) Suma de un múltiplo de una fila a otra fila.
+![[Pasted image 20261217193544.png]]
+## 13. Matrices equivalentes
+
+Las operaciones elementales se aplican convenientemente sobre una matriz de cualquier orden, con el fin de obtener un nueva forma de esa matriz del mismo orden la cual es equivalente a la dada
+
+Dos MATRICES A y B son _EQUIVALENTES_, si una de ellas se obtiene a partir de la otra por medio de una secuencia finita de operaciones elementales.
+
+Se denota: A ≈ B : “A es equivalente a B”.
+
+![[Pasted image 20261217193811.png]]
+
+## 14. Forma escalonada (FE) y reducida (FER)
+
+### Forma Escalonada por filas
+
+Una matriz A de orden mxn se llama _ESCALONADA POR FILAS o RENGLONES_ si cumple las siguientes condiciones:
+
+- Si existen filas nulas, aparecen en la parte inferior.
+- El primer elemento no nulo de cada fila no nula es 1, llamado **pivote o 1 principal**.
+- En cada columna donde hay **un pivote**, los elementos por debajo de este son cero.
+- Cada entrada principal de una fila es un “1” (pivote) y está en una columna a la derecha de la entrada principal de la fila superior
+![[Pasted image 20261217194226.png]]
+
+### Forma Escalonada Reducida por filas
+
+- Si existen filas nulas, son las últimas.
+- El primer elemento no nulo de cada fila no nula, llamado **pivote**, es 1.
+- En cada columna donde hay un pivote, el único elemento no nulo es el 1 pivote o también entrada principal 1 es la única entrada distinta de cero en su columna.
+ ![[Pasted image 20261217194243.png]]
+## 15. Algoritmo de reducción a FE y FER
+
+Una **posición pivote** en una matriz A es una ubicación en A que corresponde a un 1 principal en la forma escalonada reducida de A. Una **columna pivote** es una columna de A que contiene una posición pivote.
+
+**Ejemplo.** El siguiente ejemplo reduce la matriz A a FE y luego a FER.
+![[Pasted image 20261217194401.png]]
+![[Pasted image 20261217194415.png]]
+![[Pasted image 20261217194430.png]]
+![[Pasted image 20261217194446.png]]
+![[Pasted image 20261217195016.png]]
